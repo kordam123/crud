@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.lab</groupId>
+    <artifactId>estudantes</artifactId>
+    <version>1.0</version>
+    <!-- war = empacota como aplicação web para o WildFly publicar -->
+    <packaging>war</packaging>
+
+    <properties>
+        <maven.compiler.release>17</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <!-- O nome final vira o contexto da URL: http://localhost:8080/estudantes -->
+        <final.name>estudantes</final.name>
+        <swagger.version>2.2.22</swagger.version>
+        <swagger.ui.version>5.17.14</swagger.ui.version>
+    </properties>
+
+    <dependencies>
+        <!--
+            "provided" = o WildFly JÁ traz o Jakarta EE.
+            Usamos só para compilar; não vai dentro do .war.
+        -->
+        <dependency>
+            <groupId>jakarta.platform</groupId>
+            <artifactId>jakarta.jakartaee-api</artifactId>
+            <version>11.0.0</version>
+            <scope>provided</scope>
+        </dependency>
+
+        <!--
+            Swagger Core (versão "jakarta"): lê as anotações da API e gera
+            o documento OpenAPI em /api/openapi.json e /api/openapi.yaml
+        -->
+        <dependency>
+            <groupId>io.swagger.core.v3</groupId>
+            <artifactId>swagger-jaxrs2-jakarta</artifactId>
+            <version>${swagger.version}</version>
+        </dependency>
+
+        <!--
+            Swagger UI (arquivos estáticos da página interativa).
+            O WildFly serve sozinho o conteúdo de META-INF/resources deste jar.
+        -->
+        <dependency>
+            <groupId>org.webjars</groupId>
+            <artifactId>swagger-ui</artifactId>
+            <version>${swagger.ui.version}</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <finalName>${final.name}</finalName>
+    </build>
+</project>

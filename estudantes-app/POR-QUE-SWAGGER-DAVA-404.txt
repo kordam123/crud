@@ -1,0 +1,75 @@
+===========================================================
+POR QUE O SWAGGER DAVA 404 NO COMECO
+===========================================================
+
+RESPOSTA CURTA
+--------------
+Nao era problema do Swagger nem do codigo. O codigo estava
+certo desde o inicio. O problema era de PUBLICACAO (deploy)
+no WildFly: a aplicacao simplesmente NAO estava publicada
+naquele momento. O servidor estava no ar, mas sem a app
+rodando -> por isso todas as URLs davam 404.
+
+
+LINHA DO TEMPO (o que o log revelou)
+------------------------------------
+16:20  Deployed estudantes.war              -> ✅ no ar
+16:29  Republicado (com Swagger),
+       OpenApiResource registrado           -> ✅ no ar
+16:30  Undeployed estudantes.war            -> ❌ saiu do ar
+16:36  Servidor reiniciou, mas NAO
+       republicou                           -> ❌ fora
+(aqui) testamos -> tudo 404                  -> ❌
+
+
+POR QUE REINICIAR NAO RESOLVEU SOZINHO
+--------------------------------------
+O WildFly controla deploys com ARQUIVOS MARCADORES na pasta
+standalone/deployments. Sao arquivos vazios cujo NOME diz o
+estado da aplicacao:
+
+  estudantes.war.dodeploy    -> "por favor, publique"
+  estudantes.war.deployed    -> "esta publicado com sucesso"
+  estudantes.war.failed      -> "tentei e falhou"
+  estudantes.war.undeployed  -> "foi despublicado, NAO
+                                 republique sozinho"
+
+Quando a app foi despublicada as 16:30, ficou o marcador
+.undeployed. Ao reiniciar, o scanner viu esse marcador e
+OBEDECEU: "o usuario tirou isso do ar de proposito, vou
+deixar quieto". Por isso o 404 continuava mesmo com o
+servidor rodando.
+
+
+A CORRECAO
+----------
+Foi so trocar o sinal: apagar o .undeployed e criar um
+.dodeploy ("pode publicar"):
+
+  cd standalone/deployments
+  rm estudantes.war.undeployed
+  touch estudantes.war.dodeploy
+
+Pronto: o scanner publicou e tudo voltou (HTTP 200).
+
+
+RESUMO EM UMA FRASE
+-------------------
+O Swagger nao aparecia porque a APP INTEIRA nao estava
+publicada (marcador .undeployed), nao por causa do Swagger.
+O log de 16:29 ja provava que o OpenApiResource tinha sido
+registrado sem erro.
+
+
+DICA PRA NAO CAIR NISSO DE NOVO
+-------------------------------
+Sempre que a app "sumir", olhe os marcadores em
+standalone/deployments/. Se vir .undeployed ou .failed, o
+problema e de DEPLOY -- nao do codigo.
+
+  Ver marcadores:  ls standalone/deployments/
+
+  Forcar publicar: rm  standalone/deployments/estudantes.war.undeployed
+                   rm  standalone/deployments/estudantes.war.failed
+                   touch standalone/deployments/estudantes.war.dodeploy
+===========================================================

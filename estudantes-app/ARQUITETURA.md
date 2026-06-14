@@ -54,9 +54,16 @@ estudantes-app/
     ├── resources/META-INF/
     │   └── persistence.xml      ← 🔌 configura a conexão JPA → datasource
     │
-    └── webapp/WEB-INF/
-        └── beans.xml            ← 🫛 liga o CDI (injeção de dependência)
+    └── webapp/
+        ├── WEB-INF/
+        │   └── beans.xml        ← 🫛 liga o CDI (injeção de dependência)
+        └── swagger/
+            └── index.html       ← 📖 página interativa do Swagger UI
 ```
+
+> 💡 O `pom.xml` também ganhou as dependências **`swagger-jaxrs2-jakarta`**
+> (gera o documento OpenAPI a partir das anotações) e **`swagger-ui`** (os
+> arquivos da página interativa). Ambas viajam dentro do `.war`.
 
 ### Tabela de responsabilidades
 
@@ -66,6 +73,7 @@ estudantes-app/
 | `EstudanteResource.java` | Apresentação (Controller) | Mapeia URLs/verbos HTTP → métodos Java; devolve JSON | `@Path` `@GET` `@POST` `@PUT` `@DELETE` |
 | `EstudanteRepository.java` | Persistência (DAO) | Salva, busca, atualiza e remove no banco | `@ApplicationScoped` `@Transactional` `@PersistenceContext` |
 | `Estudante.java` | Domínio (Modelo) | Representa uma linha da tabela `estudante` | `@Entity` `@Id` `@GeneratedValue` |
+| `swagger/index.html` | Documentação | Página interativa que consome o documento OpenAPI | — |
 | `persistence.xml` | Configuração | Diz qual datasource usar e que o Hibernate crie a tabela | — |
 | `beans.xml` | Configuração | Habilita injeção de dependências (CDI) | — |
 | `pom.xml` | Build | Define dependências e empacotamento `war` | — |
@@ -173,7 +181,58 @@ flowchart LR
 
 ---
 
-## 6. De onde a URL vem (como o endereço é montado)
+## 6. 📖 Swagger / OpenAPI (documentação interativa)
+
+O projeto inclui **Swagger**, que dá uma página web onde você **vê e testa** todos
+os endpoints sem precisar de Postman ou curl.
+
+### Endereços
+
+| Recurso | URL |
+|---------|-----|
+| 🖥️ **Página interativa (Swagger UI)** | `http://localhost:8080/estudantes/swagger/index.html` |
+| 📄 Documento OpenAPI (JSON) | `http://localhost:8080/estudantes/api/openapi.json` |
+| 📄 Documento OpenAPI (YAML) | `http://localhost:8080/estudantes/api/openapi.yaml` |
+
+### Como funciona por baixo
+
+O Swagger tem **duas partes** que trabalham juntas:
+
+```mermaid
+flowchart LR
+    subgraph WAR["📦 estudantes.war"]
+        ANN["🏷️ Anotações na API<br/>@Operation, @Tag,<br/>@OpenAPIDefinition"]
+        GEN["⚙️ swagger-jaxrs2<br/>(lê as anotações)"]
+        DOC["📄 /api/openapi.json<br/>(documento gerado)"]
+        UI["📖 /swagger/index.html<br/>(Swagger UI)"]
+    end
+    Browser["🧑 Navegador"]
+
+    ANN --> GEN
+    GEN --> DOC
+    Browser -->|"1. abre a página"| UI
+    UI -->|"2. baixa o documento"| DOC
+    UI -->|"3. mostra os botões<br/>'Try it out'"| Browser
+
+    classDef gen fill:#bbf7d0,stroke:#15803d,color:#000;
+    classDef ui fill:#bfdbfe,stroke:#1d4ed8,color:#000;
+    class ANN,GEN,DOC gen;
+    class UI,Browser ui;
+```
+
+1. **Geração do documento:** a biblioteca `swagger-jaxrs2` lê as anotações
+   (`@Operation`, `@Tag`, `@OpenAPIDefinition`) das suas classes JAX-RS e monta
+   o documento OpenAPI, servido em `/api/openapi.json`.
+2. **A página visual:** o `swagger/index.html` carrega o **Swagger UI** (vindo do
+   webjar) e aponta para esse documento — gerando a tela com o botão
+   **"Try it out"** para disparar requisições reais na sua API.
+
+> ✅ Tudo embutido no `.war`: nada precisa ser configurado no WildFly para o
+> Swagger funcionar.
+
+---
+
+## 7. De onde a URL vem (como o endereço é montado)
 
 A URL final é a soma de **3 pedaços** definidos em lugares diferentes:
 
@@ -189,7 +248,7 @@ http://localhost:8080 / estudantes / api / estudantes / 1
 
 ---
 
-## 7. Como o `.war` é construído (build)
+## 8. Como o `.war` é construído (build)
 
 ```mermaid
 flowchart LR
@@ -208,7 +267,7 @@ copy target\estudantes.war ..\standalone\deployments\
 
 ---
 
-## 8. Como o WildFly fala com o MySQL
+## 9. Como o WildFly fala com o MySQL
 
 A aplicação **não** tem a senha do banco. Ela apenas pede um *datasource* pelo
 nome (`EstudantesDS`); quem guarda os dados de conexão é o **WildFly**.
@@ -230,7 +289,7 @@ banco (ex.: dev → produção) sem recompilar a aplicação.
 
 ---
 
-## 9. Glossário rápido
+## 10. Glossário rápido
 
 | Termo | O que é |
 |-------|---------|
@@ -245,4 +304,7 @@ banco (ex.: dev → produção) sem recompilar a aplicação.
 | **JNDI** | "Lista telefônica" do servidor; acha o datasource pelo nome |
 | **Entidade** | Classe Java que representa uma tabela |
 | **DAO / Repository** | Classe que isola o acesso ao banco |
+| **OpenAPI** | Padrão para descrever uma API REST num documento (JSON/YAML) |
+| **Swagger UI** | Página web que lê um documento OpenAPI e permite testar a API |
+| **webjar** | Biblioteca de arquivos web (CSS/JS) empacotada como um `.jar` |
 ```

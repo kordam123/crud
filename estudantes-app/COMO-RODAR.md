@@ -38,6 +38,16 @@ copy target\estudantes.war ..\standalone\deployments\
 O WildFly publica automaticamente. No log deve aparecer `Deployed "estudantes.war"`.
 
 ## Passo 5 — Testar a API
+
+### Opção A — Swagger UI (recomendado, visual)
+Abra no navegador:
+```
+http://localhost:8080/estudantes/swagger/index.html
+```
+Você verá todos os endpoints. Clique em um, depois em **"Try it out"**,
+preencha os dados e **"Execute"** para chamar a API de verdade.
+
+### Opção B — curl (linha de comando)
 Base: `http://localhost:8080/estudantes/api/estudantes`
 
 ```bash
