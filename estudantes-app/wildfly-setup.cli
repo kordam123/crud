@@ -30,7 +30,7 @@ data-source add \
   --driver-name=mysql \
   --connection-url=jdbc:mysql://localhost:3306/estudantes_db?serverTimezone=UTC \
   --user-name=spri \
-  --password=SUA_SENHA_AQUI \
+  --password=spri \
   --enabled=true \
   --use-ccm=true
 

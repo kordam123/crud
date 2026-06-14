@@ -125,3 +125,374 @@
 2026-06-14 14:56:41,486 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0060: Http management interface listening on http://127.0.0.1:9990/management
 2026-06-14 14:56:41,487 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0051: Admin console listening on http://127.0.0.1:9990
 2026-06-14 14:56:41,491 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0025: WildFly 40.0.0.Final (WildFly Core 32.0.0.Final) started in 4589ms - Started 335 of 540 services (349 services are lazy, passive or on-demand) - Server configuration file in use: standalone.xml - Minimum feature stability level: community
+2026-06-14 15:41:33,609 INFO  [org.jboss.modules] (main) JBoss Modules version 2.1.6.Final
+2026-06-14 15:41:34,206 INFO  [org.jboss.msc] (main) JBoss MSC version 1.5.6.Final
+2026-06-14 15:41:34,320 INFO  [org.jboss.as] (MSC service thread 1-3) WFLYSRV0049: WildFly 40.0.0.Final (WildFly Core 32.0.0.Final) starting
+2026-06-14 15:41:34,322 DEBUG [org.jboss.as.config] (MSC service thread 1-3) Configured system properties:
+	file.encoding = UTF-8
+	file.separator = \
+	java.awt.headless = true
+	java.class.path = C:\Users\Thimbax\Desktop\lab\crud\jboss-modules.jar
+	java.class.version = 66.0
+	java.home = C:\Program Files\Java\jdk-22
+	java.io.tmpdir = C:\Users\Thimbax\AppData\Local\Temp\
+	java.library.path = C:\Program Files\Java\jdk-22\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Vim\vim91;C:\Program Files\Git\cmd;C:\Program Files\aircrack-ng-1.7-win\bin;C:\Program Files\hashcat-6.2.6;C:\Program Files\maven-mvnd-1.0.2-windows-amd64\bin;C:\Program Files\apache-maven-3.9.7;C:\Program Files\apache-maven-3.9.7\bin;C:\Program Files\Graphviz\bin;C:\Program Files\Go\bin;C:\Users\Thimbax\AppData\Local\Programs\Python\Launcher\;C:\Users\Thimbax\AppData\Local\Microsoft\WindowsApps;C:\xampp\php;C:\Users\Thimbax\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Thimbax\AppData\Roaming\npm;C:\Program Files\JetBrains\PyCharm Community Edition 2024.1.1\bin;;C:\msys64\ucrt64\bin;C:\Program Files\aircrack-ng-1.7-win\bin;C:\Program Files\hashcat-6.2.6;C:\Program Files\apache-maven-3.9.7\bin;C:\Users\Thimbax\AppData\Local\GitHubDesktop\bin;C:\Users\Thimbax\go\bin;C:\Users\Thimbax\AppData\Local\Microsoft\WinGet\Links;;.
+	java.net.preferIPv4Stack = true
+	java.runtime.name = Java(TM) SE Runtime Environment
+	java.runtime.version = 22.0.2+9-70
+	java.specification.name = Java Platform API Specification
+	java.specification.vendor = Oracle Corporation
+	java.specification.version = 22
+	java.util.logging.manager = org.jboss.logmanager.LogManager
+	java.vendor = Oracle Corporation
+	java.vendor.url = https://java.oracle.com/
+	java.vendor.url.bug = https://bugreport.java.com/bugreport/
+	java.version = 22.0.2
+	java.version.date = 2024-07-16
+	java.vm.compressedOopsMode = 32-bit
+	java.vm.info = mixed mode, sharing
+	java.vm.name = Java HotSpot(TM) 64-Bit Server VM
+	java.vm.specification.name = Java Virtual Machine Specification
+	java.vm.specification.vendor = Oracle Corporation
+	java.vm.specification.version = 22
+	java.vm.vendor = Oracle Corporation
+	java.vm.version = 22.0.2+9-70
+	javax.management.builder.initial = org.jboss.as.jmx.PluggableMBeanServerBuilder
+	jboss.home.dir = C:\Users\Thimbax\Desktop\lab\crud
+	jboss.host.name = sudo
+	jboss.modules.system.pkgs = org.jboss.byteman
+	jboss.node.name = sudo
+	jboss.qualified.host.name = sudo
+	jboss.server.base.dir = C:\Users\Thimbax\Desktop\lab\crud\standalone
+	jboss.server.config.dir = C:\Users\Thimbax\Desktop\lab\crud\standalone\configuration
+	jboss.server.data.dir = C:\Users\Thimbax\Desktop\lab\crud\standalone\data
+	jboss.server.log.dir = C:\Users\Thimbax\Desktop\lab\crud\standalone\log
+	jboss.server.name = sudo
+	jboss.server.persist.config = true
+	jboss.server.temp.dir = C:\Users\Thimbax\Desktop\lab\crud\standalone\tmp
+	jboss.threads.eqe.statistics = true
+	jdk.debug = release
+	jdk.serialFilter = maxbytes=10485760;maxdepth=128;maxarray=100000;maxrefs=300000
+	line.separator = 
+
+	logging.configuration = file:C:\Users\Thimbax\Desktop\lab\crud\standalone\configuration/logging.properties
+	module.path = C:\Users\Thimbax\Desktop\lab\crud\modules
+	native.encoding = Cp1252
+	org.jboss.boot.log.file = C:\Users\Thimbax\Desktop\lab\crud\standalone\log\server.log
+	org.jboss.resolver.warning = true
+	os.arch = amd64
+	os.name = Windows 11
+	os.version = 10.0
+	path.separator = ;
+	program.name = standalone.bat
+	stderr.encoding = cp437
+	stdout.encoding = cp437
+	sun.arch.data.model = 64
+	sun.boot.library.path = C:\Program Files\Java\jdk-22\bin
+	sun.cpu.endian = little
+	sun.cpu.isalist = amd64
+	sun.io.unicode.encoding = UnicodeLittle
+	sun.java.command = C:\Users\Thimbax\Desktop\lab\crud\jboss-modules.jar -mp C:\Users\Thimbax\Desktop\lab\crud\modules org.jboss.as.standalone -Djboss.home.dir=C:\Users\Thimbax\Desktop\lab\crud
+	sun.java.launcher = SUN_STANDARD
+	sun.jnu.encoding = Cp1252
+	sun.management.compiler = HotSpot 64-Bit Tiered Compilers
+	sun.os.patch.level = 
+	user.country = US
+	user.dir = C:\Users\Thimbax\Desktop\lab\crud
+	user.home = C:\Users\Thimbax
+	user.language = en
+	user.name = Thimbax
+	user.script = 
+	user.timezone = Africa/Maputo
+	user.variant = 
+2026-06-14 15:41:34,325 DEBUG [org.jboss.as.config] (MSC service thread 1-3) VM Arguments: -Dprogram.name=standalone.bat -Xms64M -Xmx512M -Djava.net.preferIPv4Stack=true -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true -Djdk.serialFilter=maxbytes=10485760;maxdepth=128;maxarray=100000;maxrefs=300000 --add-exports=java.desktop/sun.awt=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.ldap=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.url.ldap=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.url.ldaps=ALL-UNNAMED --add-exports=jdk.naming.dns/com.sun.jndi.dns=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.management/javax.management=ALL-UNNAMED --add-opens=java.naming/javax.naming=ALL-UNNAMED -Dorg.jboss.boot.log.file=C:\Users\Thimbax\Desktop\lab\crud\standalone\log\server.log -Dlogging.configuration=file:C:\Users\Thimbax\Desktop\lab\crud\standalone\configuration/logging.properties 
+2026-06-14 15:41:35,198 INFO  [org.wildfly.security] (Controller Boot Thread) ELY00001: WildFly Elytron version 2.9.0.Final
+2026-06-14 15:41:35,708 INFO  [org.jboss.as.server] (Controller Boot Thread) WFLYSRV0039: Creating http management service using socket-binding (management-http)
+2026-06-14 15:41:35,720 INFO  [org.xnio] (MSC service thread 1-2) XNIO version 3.8.16.Final
+2026-06-14 15:41:35,727 INFO  [org.xnio.nio] (MSC service thread 1-2) XNIO NIO Implementation Version 3.8.16.Final
+2026-06-14 15:41:35,768 INFO  [org.wildfly.extension.elytron.oidc._private] (ServerService Thread Pool -- 54) WFLYOIDC0001: Activating WildFly Elytron OIDC Subsystem
+2026-06-14 15:41:35,773 INFO  [org.jboss.as.clustering.infinispan] (ServerService Thread Pool -- 56) WFLYCLINF0001: Activating Infinispan subsystem.
+2026-06-14 15:41:35,773 INFO  [org.wildfly.extension.health] (ServerService Thread Pool -- 55) WFLYHEALTH0001: Activating Base Health Subsystem
+2026-06-14 15:41:35,779 WARN  [org.jboss.as.txn] (ServerService Thread Pool -- 75) WFLYTX0013: The node-identifier attribute on the /subsystem=transactions is set to the default value. This is a danger for environments running multiple servers. Please make sure the attribute value is unique.
+2026-06-14 15:41:35,781 INFO  [org.wildfly.extension.microprofile.jwt.smallrye] (ServerService Thread Pool -- 68) WFLYJWT0001: Activating MicroProfile JWT Subsystem
+2026-06-14 15:41:35,784 INFO  [org.wildfly.extension.microprofile.config.smallrye] (ServerService Thread Pool -- 67) WFLYCONF0001: Activating MicroProfile Config Subsystem
+2026-06-14 15:41:35,790 INFO  [org.jboss.as.jsf] (ServerService Thread Pool -- 64) WFLYJSF0007: Activated the following Jakarta Server Faces Implementations: [main]
+2026-06-14 15:41:35,791 INFO  [org.jboss.as.jaxrs] (ServerService Thread Pool -- 59) WFLYRS0016: RESTEasy version 7.0.2.Final
+2026-06-14 15:41:35,817 INFO  [org.wildfly.extension.io] (ServerService Thread Pool -- 57) WFLYIO001: Worker 'default' has auto-configured to 16 IO threads with 128 max task threads based on your 8 available processors
+2026-06-14 15:41:35,821 INFO  [org.jboss.as.naming] (ServerService Thread Pool -- 69) WFLYNAM0001: Activating Naming Subsystem
+2026-06-14 15:41:35,821 INFO  [org.wildfly.extension.metrics] (ServerService Thread Pool -- 66) WFLYMETRICS0001: Activating Base Metrics Subsystem
+2026-06-14 15:41:35,823 INFO  [org.jboss.as.webservices] (ServerService Thread Pool -- 77) WFLYWS0002: Activating WebServices Extension
+2026-06-14 15:41:35,842 INFO  [org.jboss.as.connector] (MSC service thread 1-9) WFLYJCA0009: Starting Jakarta Connectors Subsystem (WildFly/IronJacamar 3.0.19.Final)
+2026-06-14 15:41:35,900 INFO  [org.jboss.as.connector.subsystems.datasources] (ServerService Thread Pool -- 45) WFLYJCA0004: Deploying JDBC-compliant driver class org.h2.Driver (version 2.4)
+2026-06-14 15:41:35,949 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-6) WFLYJCA0018: Started Driver service with driver-name = h2
+2026-06-14 15:41:35,955 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-9) WFLYUT0003: Undertow 2.4.1.Final starting
+2026-06-14 15:41:35,962 INFO  [org.jboss.as.naming] (MSC service thread 1-6) WFLYNAM0003: Starting Naming Service
+2026-06-14 15:41:35,969 INFO  [org.jboss.as.mail.extension] (MSC service thread 1-6) WFLYMAIL0001: Bound mail session [java:jboss/mail/Default]
+2026-06-14 15:41:35,995 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 76) WFLYUT0112: The value 'require-host-http11' attribute in the '/subsystem=undertow/server=default-server/http-listener=default' resource is 'false', which will be ignored. The server now always enforces the RFC 9112 requirement that HTTP/1.1 request messages include a Host header.
+2026-06-14 15:41:36,005 INFO  [org.jboss.remoting] (MSC service thread 1-9) JBoss Remoting version 5.0.31.Final
+2026-06-14 15:41:36,020 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 76) WFLYUT0112: The value 'require-host-http11' attribute in the '/subsystem=undertow/server=default-server/https-listener=https' resource is 'false', which will be ignored. The server now always enforces the RFC 9112 requirement that HTTP/1.1 request messages include a Host header.
+2026-06-14 15:41:36,061 WARN  [org.wildfly.extension.elytron] (MSC service thread 1-7) WFLYELY00023: KeyStore file 'C:\Users\Thimbax\Desktop\lab\crud\standalone\configuration\application.keystore' does not exist. Used blank.
+2026-06-14 15:41:36,127 INFO  [org.jboss.as.ejb3] (MSC service thread 1-2) WFLYEJB0482: Strict pool mdb-strict-max-pool is using a max instance size of 32 (per class), which is derived from the number of CPUs on this host.
+2026-06-14 15:41:36,127 INFO  [org.jboss.as.ejb3] (MSC service thread 1-9) WFLYEJB0481: Strict pool slsb-strict-max-pool is using a max instance size of 128 (per class), which is derived from thread worker pool sizing.
+2026-06-14 15:41:36,136 WARN  [org.wildfly.extension.elytron] (MSC service thread 1-4) WFLYELY01084: KeyStore C:\Users\Thimbax\Desktop\lab\crud\standalone\configuration\application.keystore not found, it will be auto-generated on first use with a self-signed certificate for host localhost
+2026-06-14 15:41:36,184 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 76) WFLYUT0014: Creating file handler for path 'C:\Users\Thimbax\Desktop\lab\crud/welcome-content' with options [directory-listing: 'false', follow-symlink: 'false', case-sensitive: 'true', safe-symlink-paths: '[]']
+2026-06-14 15:41:36,219 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-4) WFLYUT0012: Started server default-server.
+2026-06-14 15:41:36,221 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-7) Queuing requests.
+2026-06-14 15:41:36,224 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-7) WFLYUT0018: Host default-host starting
+2026-06-14 15:41:36,286 ERROR [org.jboss.msc.service.fail] (MSC service thread 1-4) MSC000001: Failed to start service org.wildfly.undertow.listener.default: org.jboss.msc.service.StartException in service org.wildfly.undertow.listener.default: Address already in use: bind /127.0.0.1:8080
+	at org.wildfly.extension.undertow@40.0.0.Final//org.wildfly.extension.undertow.ListenerService.start(ListenerService.java:218)
+	at org.jboss.msc@1.5.6.Final//org.jboss.msc.service.ServiceControllerImpl$StartTask.startService(ServiceControllerImpl.java:1553)
+	at org.jboss.msc@1.5.6.Final//org.jboss.msc.service.ServiceControllerImpl$StartTask.execute(ServiceControllerImpl.java:1516)
+	at org.jboss.msc@1.5.6.Final//org.jboss.msc.service.ServiceControllerImpl$ControllerTask.run(ServiceControllerImpl.java:1374)
+	at org.jboss.threads@3.9.2//org.jboss.threads.ContextHandler$1.runWith(ContextHandler.java:18)
+	at org.jboss.threads@3.9.2//org.jboss.threads.EnhancedQueueExecutor$Task.doRunWith(EnhancedQueueExecutor.java:2651)
+	at org.jboss.threads@3.9.2//org.jboss.threads.EnhancedQueueExecutor$Task.run(EnhancedQueueExecutor.java:2630)
+	at org.jboss.threads@3.9.2//org.jboss.threads.EnhancedQueueExecutor.runThreadBody(EnhancedQueueExecutor.java:1694)
+	at org.jboss.threads@3.9.2//org.jboss.threads.EnhancedQueueExecutor$ThreadBody.run(EnhancedQueueExecutor.java:1589)
+	at java.base/java.lang.Thread.run(Thread.java:1570)
+
+2026-06-14 15:41:36,453 ERROR [org.jboss.msc.service.fail] (MSC service thread 1-5) MSC000001: Failed to start service org.wildfly.management.http.extensible: org.jboss.msc.service.StartException in service org.wildfly.management.http.extensible: java.net.BindException: Address already in use: bind /127.0.0.1:9990
+	at org.jboss.as.server@32.0.0.Final//org.jboss.as.server.mgmt.UndertowHttpManagementService.start(UndertowHttpManagementService.java:442)
+	at org.jboss.msc@1.5.6.Final//org.jboss.msc.service.ServiceControllerImpl$StartTask.startService(ServiceControllerImpl.java:1553)
+	at org.jboss.msc@1.5.6.Final//org.jboss.msc.service.ServiceControllerImpl$StartTask.execute(ServiceControllerImpl.java:1516)
+	at org.jboss.msc@1.5.6.Final//org.jboss.msc.service.ServiceControllerImpl$ControllerTask.run(ServiceControllerImpl.java:1374)
+	at org.jboss.threads@3.9.2//org.jboss.threads.ContextHandler$1.runWith(ContextHandler.java:18)
+	at org.jboss.threads@3.9.2//org.jboss.threads.EnhancedQueueExecutor$Task.doRunWith(EnhancedQueueExecutor.java:2651)
+	at org.jboss.threads@3.9.2//org.jboss.threads.EnhancedQueueExecutor$Task.run(EnhancedQueueExecutor.java:2630)
+	at org.jboss.threads@3.9.2//org.jboss.threads.EnhancedQueueExecutor.runThreadBody(EnhancedQueueExecutor.java:1622)
+	at org.jboss.threads@3.9.2//org.jboss.threads.EnhancedQueueExecutor$ThreadBody.run(EnhancedQueueExecutor.java:1589)
+	at java.base/java.lang.Thread.run(Thread.java:1570)
+
+2026-06-14 15:41:36,553 INFO  [org.jboss.as.server.deployment.scanner] (MSC service thread 1-7) WFLYDS0013: Started FileSystemDeploymentService for directory C:\Users\Thimbax\Desktop\lab\crud\standalone\deployments
+2026-06-14 15:41:36,570 ERROR [org.jboss.msc.service.fail] (MSC service thread 1-2) MSC000001: Failed to start service org.wildfly.undertow.listener.https: org.jboss.msc.service.StartException in service org.wildfly.undertow.listener.https: Address already in use: bind /127.0.0.1:8443
+	at org.wildfly.extension.undertow@40.0.0.Final//org.wildfly.extension.undertow.ListenerService.start(ListenerService.java:218)
+	at org.jboss.msc@1.5.6.Final//org.jboss.msc.service.ServiceControllerImpl$StartTask.startService(ServiceControllerImpl.java:1553)
+	at org.jboss.msc@1.5.6.Final//org.jboss.msc.service.ServiceControllerImpl$StartTask.execute(ServiceControllerImpl.java:1516)
+	at org.jboss.msc@1.5.6.Final//org.jboss.msc.service.ServiceControllerImpl$ControllerTask.run(ServiceControllerImpl.java:1374)
+	at org.jboss.threads@3.9.2//org.jboss.threads.ContextHandler$1.runWith(ContextHandler.java:18)
+	at org.jboss.threads@3.9.2//org.jboss.threads.EnhancedQueueExecutor$Task.doRunWith(EnhancedQueueExecutor.java:2651)
+	at org.jboss.threads@3.9.2//org.jboss.threads.EnhancedQueueExecutor$Task.run(EnhancedQueueExecutor.java:2630)
+	at org.jboss.threads@3.9.2//org.jboss.threads.EnhancedQueueExecutor.runThreadBody(EnhancedQueueExecutor.java:1694)
+	at org.jboss.threads@3.9.2//org.jboss.threads.EnhancedQueueExecutor$ThreadBody.run(EnhancedQueueExecutor.java:1589)
+	at java.base/java.lang.Thread.run(Thread.java:1570)
+
+2026-06-14 15:41:36,638 INFO  [org.jboss.as.ejb3] (MSC service thread 1-5) WFLYEJB0493: Jakarta Enterprise Beans subsystem suspension complete
+2026-06-14 15:41:36,711 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-7) WFLYJCA0001: Bound data source [java:jboss/datasources/ExampleDS]
+2026-06-14 15:41:36,955 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 81) ISPN000974: Virtual threads support: unavailable
+2026-06-14 15:41:37,114 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 83) ISPN000556: Starting user marshaller 'org.wildfly.clustering.cache.infinispan.marshalling.UserMarshaller'
+2026-06-14 15:41:37,114 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 82) ISPN000556: Starting user marshaller 'org.wildfly.clustering.cache.infinispan.marshalling.UserMarshaller'
+2026-06-14 15:41:37,492 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 84) ISPN000556: Starting user marshaller 'org.wildfly.clustering.cache.infinispan.marshalling.UserMarshaller'
+2026-06-14 15:41:37,856 ERROR [org.jboss.as.controller.management-operation] (Controller Boot Thread) WFLYCTL0013: Operation ("add") failed - address: ([
+    ("core-service" => "management"),
+    ("management-interface" => "http-interface")
+]) - Stage: (VERIFY) - failure description: {
+    "WFLYCTL0080: Failed services" => {"org.wildfly.management.http.extensible" => "java.net.BindException: Address already in use: bind /127.0.0.1:9990"},
+    "WFLYCTL0412: Required services that are not installed:" => ["jboss.http-upgrade-registry.http-management"],
+    "WFLYCTL0180: Services with missing/unavailable dependencies" => ["service jboss.remoting.remoting-http-upgrade-service.http-management is missing [jboss.http-upgrade-registry.http-management]"]
+}
+2026-06-14 15:41:37,857 ERROR [org.jboss.as.controller.management-operation] (Controller Boot Thread) WFLYCTL0013: Operation ("add") failed - address: ([
+    ("subsystem" => "remoting"),
+    ("http-connector" => "http-remoting-connector")
+]) - Stage: (VERIFY) - failure description: {
+    "WFLYCTL0412: Required services that are not installed:" => ["jboss.http-upgrade-registry.default"],
+    "WFLYCTL0180: Services with missing/unavailable dependencies" => ["service jboss.remoting.remoting-http-upgrade-service.http-remoting-connector is missing [jboss.http-upgrade-registry.default]"]
+}
+2026-06-14 15:41:37,892 ERROR [org.jboss.as.controller.management-operation] (Controller Boot Thread) WFLYCTL0013: Operation ("add") failed - address: ([
+    ("subsystem" => "undertow"),
+    ("server" => "default-server"),
+    ("http-listener" => "default")
+]) - Stage: (VERIFY) - failure description: {"WFLYCTL0080: Failed services" => {"org.wildfly.undertow.server.listener.default-server.default" => "Address already in use: bind /127.0.0.1:8080"}}
+2026-06-14 15:41:37,893 ERROR [org.jboss.as.controller.management-operation] (Controller Boot Thread) WFLYCTL0013: Operation ("add") failed - address: ([
+    ("subsystem" => "undertow"),
+    ("server" => "default-server"),
+    ("https-listener" => "https")
+]) - Stage: (VERIFY) - failure description: {"WFLYCTL0080: Failed services" => {"org.wildfly.undertow.listener.https" => "Address already in use: bind /127.0.0.1:8443"}}
+2026-06-14 15:41:37,895 ERROR [org.jboss.as.controller] (Controller Boot Thread) WFLYCTL0459: Triggering roll back due to missing management services.
+2026-06-14 15:41:37,895 ERROR [org.jboss.as.controller.management-operation] (Controller Boot Thread) WFLYCTL0013: Operation ("add") failed - address: ([
+    ("core-service" => "management"),
+    ("management-interface" => "http-interface")
+]) - Stage: (VERIFY) - failure description: {
+    "WFLYCTL0080: Failed services" => {"org.wildfly.management.http.extensible" => "java.net.BindException: Address already in use: bind /127.0.0.1:9990"},
+    "WFLYCTL0412: Required services that are not installed:" => ["jboss.http-upgrade-registry.http-management"],
+    "WFLYCTL0180: Services with missing/unavailable dependencies" => ["service jboss.remoting.remoting-http-upgrade-service.http-management is missing [jboss.http-upgrade-registry.http-management]"]
+}
+2026-06-14 15:41:37,913 INFO  [org.jboss.as.mail.extension] (MSC service thread 1-9) WFLYMAIL0002: Unbound mail session [java:jboss/mail/Default]
+2026-06-14 15:41:37,914 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-5) WFLYJCA0010: Unbound data source [java:jboss/datasources/ExampleDS]
+2026-06-14 15:41:37,917 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-6) WFLYUT0019: Host default-host stopping
+2026-06-14 15:41:37,919 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-4) WFLYUT0004: Undertow 2.4.1.Final stopping
+2026-06-14 15:41:37,924 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-8) WFLYJCA0019: Stopped Driver service with driver-name = h2
+2026-06-14 15:41:37,932 FATAL [org.jboss.as.server] (Controller Boot Thread) WFLYSRV0056: Server boot has failed in an unrecoverable manner; exiting. See previous messages for details. - Server configuration file in use: standalone.xml - Minimum feature stability level: community
+2026-06-14 15:41:37,939 INFO  [org.jboss.as] (MSC service thread 1-7) WFLYSRV0050: WildFly 40.0.0.Final (WildFly Core 32.0.0.Final) stopped in 3ms
+2026-06-14 15:42:14,585 INFO  [org.jboss.as.controller.management-deprecated] (management-handler-thread - 2) WFLYCTL0028: Attribute 'driver-name' in the resource at address '/subsystem=datasources/jdbc-driver=mysql' is deprecated, and may be removed in a future version. See the attribute description in the output of the read-resource-description operation to learn more about the deprecation.
+2026-06-14 15:42:14,605 INFO  [org.jboss.as.connector.subsystems.datasources] (management-handler-thread - 2) WFLYJCA0005: Deploying non-JDBC-compliant driver class com.mysql.cj.jdbc.Driver (version 9.1)
+2026-06-14 15:42:14,607 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-4) WFLYJCA0018: Started Driver service with driver-name = mysql
+2026-06-14 15:42:14,676 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-9) WFLYJCA0001: Bound data source [java:jboss/datasources/EstudantesDS]
+2026-06-14 16:05:14,597 INFO  [org.jboss.modules] (main) JBoss Modules version 2.1.6.Final
+2026-06-14 16:05:15,215 INFO  [org.jboss.msc] (main) JBoss MSC version 1.5.6.Final
+2026-06-14 16:05:15,330 INFO  [org.jboss.as] (MSC service thread 1-3) WFLYSRV0049: WildFly 40.0.0.Final (WildFly Core 32.0.0.Final) starting
+2026-06-14 16:05:15,331 DEBUG [org.jboss.as.config] (MSC service thread 1-3) Configured system properties:
+	file.encoding = UTF-8
+	file.separator = \
+	java.awt.headless = true
+	java.class.path = C:\Users\Thimbax\Desktop\lab\crud\jboss-modules.jar
+	java.class.version = 66.0
+	java.home = C:\Program Files\Java\jdk-22
+	java.io.tmpdir = C:\Users\Thimbax\AppData\Local\Temp\
+	java.library.path = C:\Program Files\Java\jdk-22\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Vim\vim91;C:\Program Files\Git\cmd;C:\Program Files\aircrack-ng-1.7-win\bin;C:\Program Files\hashcat-6.2.6;C:\Program Files\maven-mvnd-1.0.2-windows-amd64\bin;C:\Program Files\apache-maven-3.9.7;C:\Program Files\apache-maven-3.9.7\bin;C:\Program Files\Graphviz\bin;C:\Program Files\Go\bin;C:\Users\Thimbax\AppData\Local\Programs\Python\Launcher\;C:\Users\Thimbax\AppData\Local\Microsoft\WindowsApps;C:\xampp\php;C:\Users\Thimbax\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Thimbax\AppData\Roaming\npm;C:\Program Files\JetBrains\PyCharm Community Edition 2024.1.1\bin;;C:\msys64\ucrt64\bin;C:\Program Files\aircrack-ng-1.7-win\bin;C:\Program Files\hashcat-6.2.6;C:\Program Files\apache-maven-3.9.7\bin;C:\Users\Thimbax\AppData\Local\GitHubDesktop\bin;C:\Users\Thimbax\go\bin;C:\Users\Thimbax\AppData\Local\Microsoft\WinGet\Links;;.
+	java.net.preferIPv4Stack = true
+	java.runtime.name = Java(TM) SE Runtime Environment
+	java.runtime.version = 22.0.2+9-70
+	java.specification.name = Java Platform API Specification
+	java.specification.vendor = Oracle Corporation
+	java.specification.version = 22
+	java.util.logging.manager = org.jboss.logmanager.LogManager
+	java.vendor = Oracle Corporation
+	java.vendor.url = https://java.oracle.com/
+	java.vendor.url.bug = https://bugreport.java.com/bugreport/
+	java.version = 22.0.2
+	java.version.date = 2024-07-16
+	java.vm.compressedOopsMode = 32-bit
+	java.vm.info = mixed mode, sharing
+	java.vm.name = Java HotSpot(TM) 64-Bit Server VM
+	java.vm.specification.name = Java Virtual Machine Specification
+	java.vm.specification.vendor = Oracle Corporation
+	java.vm.specification.version = 22
+	java.vm.vendor = Oracle Corporation
+	java.vm.version = 22.0.2+9-70
+	javax.management.builder.initial = org.jboss.as.jmx.PluggableMBeanServerBuilder
+	jboss.home.dir = C:\Users\Thimbax\Desktop\lab\crud
+	jboss.host.name = sudo
+	jboss.modules.system.pkgs = org.jboss.byteman
+	jboss.node.name = sudo
+	jboss.qualified.host.name = sudo
+	jboss.server.base.dir = C:\Users\Thimbax\Desktop\lab\crud\standalone
+	jboss.server.config.dir = C:\Users\Thimbax\Desktop\lab\crud\standalone\configuration
+	jboss.server.data.dir = C:\Users\Thimbax\Desktop\lab\crud\standalone\data
+	jboss.server.log.dir = C:\Users\Thimbax\Desktop\lab\crud\standalone\log
+	jboss.server.name = sudo
+	jboss.server.persist.config = true
+	jboss.server.temp.dir = C:\Users\Thimbax\Desktop\lab\crud\standalone\tmp
+	jboss.threads.eqe.statistics = true
+	jdk.debug = release
+	jdk.serialFilter = maxbytes=10485760;maxdepth=128;maxarray=100000;maxrefs=300000
+	line.separator = 
+
+	logging.configuration = file:C:\Users\Thimbax\Desktop\lab\crud\standalone\configuration/logging.properties
+	module.path = C:\Users\Thimbax\Desktop\lab\crud\modules
+	native.encoding = Cp1252
+	org.jboss.boot.log.file = C:\Users\Thimbax\Desktop\lab\crud\standalone\log/server.log
+	org.jboss.resolver.warning = true
+	os.arch = amd64
+	os.name = Windows 11
+	os.version = 10.0
+	path.separator = ;
+	stderr.encoding = cp437
+	stdout.encoding = cp437
+	sun.arch.data.model = 64
+	sun.boot.library.path = C:\Program Files\Java\jdk-22\bin
+	sun.cpu.endian = little
+	sun.cpu.isalist = amd64
+	sun.io.unicode.encoding = UnicodeLittle
+	sun.java.command = C:\Users\Thimbax\Desktop\lab\crud\jboss-modules.jar -mp C:\Users\Thimbax\Desktop\lab\crud\modules org.jboss.as.standalone
+	sun.java.launcher = SUN_STANDARD
+	sun.jnu.encoding = Cp1252
+	sun.management.compiler = HotSpot 64-Bit Tiered Compilers
+	sun.os.patch.level = 
+	user.country = US
+	user.dir = C:\Users\Thimbax\Desktop\lab\crud
+	user.home = C:\Users\Thimbax
+	user.language = en
+	user.name = Thimbax
+	user.script = 
+	user.timezone = Africa/Maputo
+	user.variant = 
+2026-06-14 16:05:15,333 DEBUG [org.jboss.as.config] (MSC service thread 1-3) VM Arguments: -Xms64M -Xmx512M -Djava.net.preferIPv4Stack=true -Djboss.modules.system.pkgs=org.jboss.byteman -Djava.awt.headless=true -Djdk.serialFilter=maxbytes=10485760;maxdepth=128;maxarray=100000;maxrefs=300000 --add-exports=java.desktop/sun.awt=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.ldap=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.url.ldap=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.url.ldaps=ALL-UNNAMED --add-exports=jdk.naming.dns/com.sun.jndi.dns=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.management/javax.management=ALL-UNNAMED --add-opens=java.naming/javax.naming=ALL-UNNAMED -Dorg.jboss.boot.log.file=C:\Users\Thimbax\Desktop\lab\crud\standalone\log/server.log -Dlogging.configuration=file:C:\Users\Thimbax\Desktop\lab\crud\standalone\configuration/logging.properties -Djboss.home.dir=C:\Users\Thimbax\Desktop\lab\crud -Djboss.server.base.dir=C:\Users\Thimbax\Desktop\lab\crud\standalone -Djboss.server.config.dir=C:\Users\Thimbax\Desktop\lab\crud\standalone\configuration 
+2026-06-14 16:05:16,199 INFO  [org.wildfly.security] (Controller Boot Thread) ELY00001: WildFly Elytron version 2.9.0.Final
+2026-06-14 16:05:16,695 INFO  [org.jboss.as.repository] (ServerService Thread Pool -- 17) WFLYDR0001: Content added at location C:\Users\Thimbax\Desktop\lab\crud\standalone\data\content\39\2f566d8df745de54e0f730c8b00166c6d7b21f\content
+2026-06-14 16:05:16,719 INFO  [org.jboss.as.server] (Controller Boot Thread) WFLYSRV0039: Creating http management service using socket-binding (management-http)
+2026-06-14 16:05:16,739 INFO  [org.xnio] (MSC service thread 1-3) XNIO version 3.8.16.Final
+2026-06-14 16:05:16,745 INFO  [org.xnio.nio] (MSC service thread 1-3) XNIO NIO Implementation Version 3.8.16.Final
+2026-06-14 16:05:16,781 INFO  [org.wildfly.extension.elytron.oidc._private] (ServerService Thread Pool -- 54) WFLYOIDC0001: Activating WildFly Elytron OIDC Subsystem
+2026-06-14 16:05:16,785 INFO  [org.wildfly.extension.health] (ServerService Thread Pool -- 55) WFLYHEALTH0001: Activating Base Health Subsystem
+2026-06-14 16:05:16,787 INFO  [org.jboss.as.clustering.infinispan] (ServerService Thread Pool -- 56) WFLYCLINF0001: Activating Infinispan subsystem.
+2026-06-14 16:05:16,802 INFO  [org.wildfly.extension.microprofile.jwt.smallrye] (ServerService Thread Pool -- 68) WFLYJWT0001: Activating MicroProfile JWT Subsystem
+2026-06-14 16:05:16,802 INFO  [org.wildfly.extension.microprofile.config.smallrye] (ServerService Thread Pool -- 67) WFLYCONF0001: Activating MicroProfile Config Subsystem
+2026-06-14 16:05:16,802 WARN  [org.jboss.as.txn] (ServerService Thread Pool -- 75) WFLYTX0013: The node-identifier attribute on the /subsystem=transactions is set to the default value. This is a danger for environments running multiple servers. Please make sure the attribute value is unique.
+2026-06-14 16:05:16,803 INFO  [org.jboss.as.naming] (ServerService Thread Pool -- 69) WFLYNAM0001: Activating Naming Subsystem
+2026-06-14 16:05:16,810 INFO  [org.jboss.as.jaxrs] (ServerService Thread Pool -- 59) WFLYRS0016: RESTEasy version 7.0.2.Final
+2026-06-14 16:05:16,814 INFO  [org.jboss.as.jsf] (ServerService Thread Pool -- 64) WFLYJSF0007: Activated the following Jakarta Server Faces Implementations: [main]
+2026-06-14 16:05:16,829 INFO  [org.wildfly.extension.metrics] (ServerService Thread Pool -- 66) WFLYMETRICS0001: Activating Base Metrics Subsystem
+2026-06-14 16:05:16,873 INFO  [org.wildfly.extension.io] (ServerService Thread Pool -- 57) WFLYIO001: Worker 'default' has auto-configured to 16 IO threads with 128 max task threads based on your 8 available processors
+2026-06-14 16:05:16,875 INFO  [org.jboss.as.webservices] (ServerService Thread Pool -- 77) WFLYWS0002: Activating WebServices Extension
+2026-06-14 16:05:16,910 INFO  [org.jboss.as.server.deployment] (MSC service thread 1-7) WFLYSRV0027: Starting deployment of "estudantes.war" (runtime-name: "estudantes.war")
+2026-06-14 16:05:16,923 INFO  [org.jboss.as.connector.subsystems.datasources] (ServerService Thread Pool -- 45) WFLYJCA0004: Deploying JDBC-compliant driver class org.h2.Driver (version 2.4)
+2026-06-14 16:05:16,926 INFO  [org.jboss.as.connector] (MSC service thread 1-7) WFLYJCA0009: Starting Jakarta Connectors Subsystem (WildFly/IronJacamar 3.0.19.Final)
+2026-06-14 16:05:16,950 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-6) WFLYUT0003: Undertow 2.4.1.Final starting
+2026-06-14 16:05:16,975 INFO  [org.jboss.as.naming] (MSC service thread 1-7) WFLYNAM0003: Starting Naming Service
+2026-06-14 16:05:16,979 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-9) WFLYJCA0018: Started Driver service with driver-name = h2
+2026-06-14 16:05:16,980 INFO  [org.jboss.as.mail.extension] (MSC service thread 1-9) WFLYMAIL0001: Bound mail session [java:jboss/mail/Default]
+2026-06-14 16:05:16,990 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 76) WFLYUT0112: The value 'require-host-http11' attribute in the '/subsystem=undertow/server=default-server/http-listener=default' resource is 'false', which will be ignored. The server now always enforces the RFC 9112 requirement that HTTP/1.1 request messages include a Host header.
+2026-06-14 16:05:17,016 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 76) WFLYUT0112: The value 'require-host-http11' attribute in the '/subsystem=undertow/server=default-server/https-listener=https' resource is 'false', which will be ignored. The server now always enforces the RFC 9112 requirement that HTTP/1.1 request messages include a Host header.
+2026-06-14 16:05:17,017 INFO  [org.jboss.remoting] (MSC service thread 1-9) JBoss Remoting version 5.0.31.Final
+2026-06-14 16:05:17,037 INFO  [org.jboss.as.connector.subsystems.datasources] (ServerService Thread Pool -- 45) WFLYJCA0005: Deploying non-JDBC-compliant driver class com.mysql.cj.jdbc.Driver (version 9.1)
+2026-06-14 16:05:17,065 WARN  [org.wildfly.extension.elytron] (MSC service thread 1-3) WFLYELY00023: KeyStore file 'C:\Users\Thimbax\Desktop\lab\crud\standalone\configuration\application.keystore' does not exist. Used blank.
+2026-06-14 16:05:17,068 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-7) WFLYJCA0018: Started Driver service with driver-name = mysql
+2026-06-14 16:05:17,126 WARN  [org.wildfly.extension.elytron] (MSC service thread 1-2) WFLYELY01084: KeyStore C:\Users\Thimbax\Desktop\lab\crud\standalone\configuration\application.keystore not found, it will be auto-generated on first use with a self-signed certificate for host localhost
+2026-06-14 16:05:17,156 INFO  [org.jboss.as.ejb3] (MSC service thread 1-8) WFLYEJB0482: Strict pool mdb-strict-max-pool is using a max instance size of 32 (per class), which is derived from the number of CPUs on this host.
+2026-06-14 16:05:17,156 INFO  [org.jboss.as.ejb3] (MSC service thread 1-9) WFLYEJB0481: Strict pool slsb-strict-max-pool is using a max instance size of 128 (per class), which is derived from thread worker pool sizing.
+2026-06-14 16:05:17,159 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 76) WFLYUT0014: Creating file handler for path 'C:\Users\Thimbax\Desktop\lab\crud/welcome-content' with options [directory-listing: 'false', follow-symlink: 'false', case-sensitive: 'true', safe-symlink-paths: '[]']
+2026-06-14 16:05:17,206 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-2) WFLYUT0012: Started server default-server.
+2026-06-14 16:05:17,208 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-4) Queuing requests.
+2026-06-14 16:05:17,212 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-4) WFLYUT0018: Host default-host starting
+2026-06-14 16:05:17,285 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-6) WFLYUT0006: Undertow HTTP listener default listening on 127.0.0.1:8080
+2026-06-14 16:05:17,486 INFO  [org.jboss.as.server.deployment.scanner] (MSC service thread 1-9) WFLYDS0013: Started FileSystemDeploymentService for directory C:\Users\Thimbax\Desktop\lab\crud\standalone\deployments
+2026-06-14 16:05:17,517 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-3) WFLYUT0006: Undertow HTTPS listener https listening on 127.0.0.1:8443
+2026-06-14 16:05:17,563 INFO  [org.jboss.as.ejb3] (MSC service thread 1-6) WFLYEJB0493: Jakarta Enterprise Beans subsystem suspension complete
+2026-06-14 16:05:17,686 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-6) WFLYJCA0001: Bound data source [java:jboss/datasources/EstudantesDS]
+2026-06-14 16:05:17,686 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-7) WFLYJCA0001: Bound data source [java:jboss/datasources/ExampleDS]
+2026-06-14 16:05:17,745 INFO  [org.jboss.ws.common.management] (MSC service thread 1-5) JBWS022052: Starting JBossWS 7.3.8.Final (Apache CXF 4.0.11) 
+2026-06-14 16:05:18,093 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 80) ISPN000974: Virtual threads support: unavailable
+2026-06-14 16:05:18,205 INFO  [org.jboss.as.jpa] (MSC service thread 1-5) WFLYJPA0002: Read persistence.xml for estudantesPU
+2026-06-14 16:05:18,270 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 82) ISPN000556: Starting user marshaller 'org.wildfly.clustering.cache.infinispan.marshalling.UserMarshaller'
+2026-06-14 16:05:18,273 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 84) ISPN000556: Starting user marshaller 'org.wildfly.clustering.cache.infinispan.marshalling.UserMarshaller'
+2026-06-14 16:05:18,440 INFO  [org.jipijapa] (MSC service thread 1-7) JIPIORMV7020260: Second level cache enabled for estudantes.war#estudantesPU
+2026-06-14 16:05:18,478 INFO  [org.jboss.weld.deployer] (MSC service thread 1-4) WFLYWELD0003: Processing weld deployment estudantes.war
+2026-06-14 16:05:18,721 INFO  [org.hibernate.validator.internal.util.Version] (MSC service thread 1-4) HV000001: Hibernate Validator 9.1.0.Final
+2026-06-14 16:05:18,772 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 83) ISPN000556: Starting user marshaller 'org.wildfly.clustering.cache.infinispan.marshalling.UserMarshaller'
+2026-06-14 16:05:19,182 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 82) WFLYJPA0010: Starting Persistence Unit (phase 1 of 2) Service 'estudantes.war#estudantesPU'
+2026-06-14 16:05:19,194 INFO  [org.hibernate.orm.jpa] (ServerService Thread Pool -- 82) HHH008540: Processing PersistenceUnitInfo [name: estudantesPU]
+2026-06-14 16:05:19,200 INFO  [org.jipijapa] (MSC service thread 1-4) JIPIORMV7020260: Second level cache enabled for estudantes.war#estudantesPU
+2026-06-14 16:05:19,266 INFO  [org.jboss.weld.Version] (MSC service thread 1-4) WELD-000900: 6.0.4 (Final)
+2026-06-14 16:05:19,296 INFO  [org.hibernate.orm.core] (ServerService Thread Pool -- 82) HHH000001: Hibernate ORM core version 7.3.2.Final
+2026-06-14 16:05:19,346 INFO  [org.hibernate.orm.cache] (ServerService Thread Pool -- 82) HHH90001028: Second-level cache region factory [org.infinispan.hibernate.cache.v6.InfinispanRegionFactory]
+2026-06-14 16:05:19,545 INFO  [org.hibernate.envers.boot.internal.EnversServiceImpl] (ServerService Thread Pool -- 82) Envers integration enabled? : true
+2026-06-14 16:05:19,729 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 82) WFLYJPA0010: Starting Persistence Unit (phase 2 of 2) Service 'estudantes.war#estudantesPU'
+2026-06-14 16:05:19,959 WARN  [org.hibernate.orm.core] (ServerService Thread Pool -- 82) HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-06-14 16:05:19,974 INFO  [org.hibernate.orm.connections.pooling] (ServerService Thread Pool -- 82) HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/estudantes_db?serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: estudantes_db/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-14 16:05:20,974 INFO  [stdout] (ServerService Thread Pool -- 82) Hibernate: 
+2026-06-14 16:05:20,975 INFO  [stdout] (ServerService Thread Pool -- 82)     create table estudante (
+2026-06-14 16:05:20,975 INFO  [stdout] (ServerService Thread Pool -- 82)         id bigint not null auto_increment,
+2026-06-14 16:05:20,975 INFO  [stdout] (ServerService Thread Pool -- 82)         curso varchar(255),
+2026-06-14 16:05:20,975 INFO  [stdout] (ServerService Thread Pool -- 82)         email varchar(255),
+2026-06-14 16:05:20,976 INFO  [stdout] (ServerService Thread Pool -- 82)         idade integer,
+2026-06-14 16:05:20,976 INFO  [stdout] (ServerService Thread Pool -- 82)         nome varchar(255),
+2026-06-14 16:05:20,976 INFO  [stdout] (ServerService Thread Pool -- 82)         primary key (id)
+2026-06-14 16:05:20,976 INFO  [stdout] (ServerService Thread Pool -- 82)     ) engine=InnoDB
+2026-06-14 16:05:22,043 INFO  [org.jboss.resteasy.resteasy_jaxrs.i18n] (ServerService Thread Pool -- 81) RESTEASY002225: Deploying jakarta.ws.rs.core.Application: class com.lab.estudantes.RestApplication
+2026-06-14 16:05:22,099 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 81) WFLYUT0021: Registered web context: '/estudantes' for server 'default-server'
+2026-06-14 16:05:22,158 INFO  [org.jboss.as.server] (ServerService Thread Pool -- 46) WFLYSRV0010: Deployed "estudantes.war" (runtime-name : "estudantes.war")
+2026-06-14 16:05:22,204 INFO  [org.jboss.as.server] (Controller Boot Thread) WFLYSRV0212: Resuming server
+2026-06-14 16:05:22,209 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0060: Http management interface listening on http://127.0.0.1:9990/management
+2026-06-14 16:05:22,211 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0051: Admin console listening on http://127.0.0.1:9990
+2026-06-14 16:05:22,212 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0025: WildFly 40.0.0.Final (WildFly Core 32.0.0.Final) started in 8047ms - Started 446 of 636 services (355 services are lazy, passive or on-demand) - Server configuration file in use: standalone.xml - Minimum feature stability level: community
