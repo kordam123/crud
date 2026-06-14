@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main44">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/wildfly/clustering/server/api/main/wildfly-clustering-server-api-10.0.7.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/wildfly/clustering/server/api/main/wildfly-clustering-server-api-40.0.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

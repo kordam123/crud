@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="wildfly-patching-32.0.0.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/as/patching/main/wildfly-patching-32.0.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

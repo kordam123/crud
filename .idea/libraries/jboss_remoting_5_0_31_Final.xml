@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="jboss-remoting-5.0.31.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/remoting/main/jboss-remoting-5.0.31.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

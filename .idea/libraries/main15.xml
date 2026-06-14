@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main15">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/xts/main/jbossxts-7.3.4.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/xts/main/jbosstxbridge-7.3.4.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="main5">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/infinispan/hibernate-cache/main/infinispan-hibernate-cache-commons-16.0.11.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/infinispan/hibernate-cache/main/infinispan-hibernate-cache-v66-16.0.11.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/infinispan/hibernate-cache/main/infinispan-hibernate-cache-spi-16.0.11.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

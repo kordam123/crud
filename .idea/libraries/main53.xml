@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main53">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/apache/httpcomponents/core/main/httpclient-4.5.14.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/apache/httpcomponents/core/main/httpcore-4.4.16.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

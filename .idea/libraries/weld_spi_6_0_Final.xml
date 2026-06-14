@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="weld-spi-6.0.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/weld/spi/main/weld-spi-6.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

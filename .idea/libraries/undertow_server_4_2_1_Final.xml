@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="undertow-server-4.2.1.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/wildfly/security/elytron-web/undertow-server/main/undertow-server-4.2.1.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

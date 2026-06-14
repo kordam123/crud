@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main4">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/asm/asm/main/asm-util-9.9.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/asm/asm/main/asm-9.9.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

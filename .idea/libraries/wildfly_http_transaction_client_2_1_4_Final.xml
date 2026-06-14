@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="wildfly-http-transaction-client-2.1.4.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/wildfly/http-client/transaction/main/wildfly-http-transaction-client-2.1.4.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

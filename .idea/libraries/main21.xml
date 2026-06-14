@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="main21">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/com/google/protobuf/main/protobuf-java-4.28.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/com/google/protobuf/main/protobuf-java-util-4.28.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/com/google/protobuf/main/proto-google-common-protos-2.0.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

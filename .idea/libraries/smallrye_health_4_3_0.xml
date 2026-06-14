@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="smallrye-health-4.3.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/smallrye/health/main/smallrye-health-4.3.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

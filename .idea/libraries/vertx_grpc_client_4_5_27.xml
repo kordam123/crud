@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="vertx-grpc-client-4.5.27">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/vertx/grpc-client/main/vertx-grpc-client-4.5.27.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

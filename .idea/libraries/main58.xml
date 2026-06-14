@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main58">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/com/sun/xml/messaging/saaj/main/stax-ex-2.1.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/com/sun/xml/messaging/saaj/main/saaj-impl-3.0.5.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="lz4-java-1.10.4">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/at/yawk/lz4/lz4-java/main/lz4-java-1.10.4.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

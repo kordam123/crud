@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main8">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/apache/cxf/main/cxf-core-4.0.11.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/apache/cxf/main/cxf-rt-features-logging-4.0.11.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

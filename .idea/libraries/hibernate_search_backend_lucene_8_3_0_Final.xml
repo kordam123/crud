@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="hibernate-search-backend-lucene-8.3.0.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/hibernate/search/backend/lucene/main/hibernate-search-backend-lucene-8.3.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

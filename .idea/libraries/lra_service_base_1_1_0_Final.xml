@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="lra-service-base-1.1.0.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/narayana/lra/lra-service-base/main/lra-service-base-1.1.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="main41">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/as/jpa/main/wildfly-jpa-container-32-40.0.0.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/as/jpa/main/persistence-cdi-extension-40.0.0.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/as/jpa/main/wildfly-jpa-40.0.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main18">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/glassfish/soteria/main/soteria.spi.bean.decorator.weld-4.0.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/glassfish/soteria/main/soteria-4.0.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

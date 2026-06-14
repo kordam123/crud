@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main35">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/jakarta/servlet/jstl/api/main/jakarta.servlet.jsp.jstl-api-3.0.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/jakarta/servlet/jstl/api/main/jakarta.servlet.jsp.jstl-3.0.1-jbossorg-1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

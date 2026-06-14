@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="mutiny-3.1.1">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/smallrye/reactive/mutiny/main/mutiny-3.1.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="main13">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/narayana/lra/lra-participant/main/narayana-lra-1.1.0.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/narayana/lra/lra-participant/main/lra-proxy-api-1.1.0.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/narayana/lra/lra-participant/main/lra-client-1.1.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

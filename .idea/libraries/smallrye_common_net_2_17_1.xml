@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="smallrye-common-net-2.17.1">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/smallrye/common/net/main/smallrye-common-net-2.17.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

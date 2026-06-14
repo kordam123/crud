@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main20">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/elasticsearch/client/rest-client/main/elasticsearch-rest-client-9.3.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/elasticsearch/client/rest-client/main/elasticsearch-rest-client-sniffer-9.3.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

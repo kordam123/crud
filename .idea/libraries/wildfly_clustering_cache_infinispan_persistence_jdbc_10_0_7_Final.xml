@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="wildfly-clustering-cache-infinispan-persistence-jdbc-10.0.7.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/wildfly/clustering/cache/infinispan/persistence/jdbc/main/wildfly-clustering-cache-infinispan-persistence-jdbc-10.0.7.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="main24">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/instrumentation/api/main/opentelemetry-instrumentation-api-incubator-2.14.0-alpha.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/instrumentation/api/main/opentelemetry-runtime-telemetry-java8-2.14.0-alpha.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/instrumentation/api/main/opentelemetry-instrumentation-api-2.14.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

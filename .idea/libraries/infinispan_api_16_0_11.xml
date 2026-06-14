@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="infinispan-api-16.0.11">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/infinispan/api/main/infinispan-api-16.0.11.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

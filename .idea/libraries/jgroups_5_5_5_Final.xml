@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="jgroups-5.5.5.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jgroups/main/jgroups-5.5.5.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

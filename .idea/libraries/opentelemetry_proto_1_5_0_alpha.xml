@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="opentelemetry-proto-1.5.0-alpha">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/proto/main/opentelemetry-proto-1.5.0-alpha.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

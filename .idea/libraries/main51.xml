@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main51">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/apache/activemq/artemis/journal/main/activemq-artemis-native-2.0.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/apache/activemq/artemis/journal/main/artemis-journal-2.53.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

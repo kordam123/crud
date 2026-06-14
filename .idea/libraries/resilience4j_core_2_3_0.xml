@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="resilience4j-core-2.3.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/github/resilience4j/core/main/resilience4j-core-2.3.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

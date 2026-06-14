@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="protostream-6.0.7">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/infinispan/protostream/main/protostream-6.0.7.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

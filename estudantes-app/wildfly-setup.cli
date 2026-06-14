@@ -1,0 +1,38 @@
+# ============================================================
+# Script de configuração do MySQL no WildFly
+# Rodar com o servidor LIGADO:
+#   bin\jboss-cli.bat --connect --file=estudantes-app\wildfly-setup.cli
+#
+# ANTES de rodar, ajuste:
+#   - O caminho do JAR do conector (linha "module add")
+#   - user-name e password no final
+# ============================================================
+
+# 1) Instala o driver MySQL como módulo do WildFly
+#    Troque o caminho --resources pelo local do JAR baixado.
+module add \
+  --name=com.mysql \
+  --resources=C:\Users\Thimbax\.m2\repository\com\mysql\mysql-connector-j\9.1.0\mysql-connector-j-9.1.0.jar \
+  --dependencies=java.base,java.naming,java.sql,java.transaction.xa,java.management
+
+# 2) Registra o driver JDBC no subsistema de datasources
+/subsystem=datasources/jdbc-driver=mysql:add( \
+  driver-name=mysql, \
+  driver-module-name=com.mysql, \
+  driver-class-name=com.mysql.cj.jdbc.Driver, \
+  driver-xa-datasource-class-name=com.mysql.cj.jdbc.MysqlXADataSource)
+
+# 3) Cria o datasource que o persistence.xml usa
+#    >>> Ajuste user-name e password <<<
+data-source add \
+  --name=EstudantesDS \
+  --jndi-name=java:jboss/datasources/EstudantesDS \
+  --driver-name=mysql \
+  --connection-url=jdbc:mysql://localhost:3306/estudantes_db?serverTimezone=UTC \
+  --user-name=spri \
+  --password=SUA_SENHA_AQUI \
+  --enabled=true \
+  --use-ccm=true
+
+# 4) Testa a conexão
+/subsystem=datasources/data-source=EstudantesDS:test-connection-in-pool

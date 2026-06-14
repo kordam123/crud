@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="main56">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/exporter/main/opentelemetry-exporter-logging-1.48.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/exporter/main/jackson-jr-objects-2.21.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/exporter/main/opentelemetry-exporter-common-1.48.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/exporter/main/opentelemetry-exporter-otlp-common-1.48.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

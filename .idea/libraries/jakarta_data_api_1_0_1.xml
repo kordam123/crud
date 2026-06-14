@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="jakarta.data-api-1.0.1">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/jakarta/data/api/main/jakarta.data-api-1.0.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

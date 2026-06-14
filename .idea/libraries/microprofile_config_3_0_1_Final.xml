@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="microprofile-config-3.0.1.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/resteasy/microprofile/config/main/microprofile-config-3.0.1.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

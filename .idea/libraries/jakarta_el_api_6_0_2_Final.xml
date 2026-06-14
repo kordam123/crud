@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="jakarta.el-api-6.0.2.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/jakarta/el/api/main/jakarta.el-api-6.0.2.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

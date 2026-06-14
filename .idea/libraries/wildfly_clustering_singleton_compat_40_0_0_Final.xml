@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="wildfly-clustering-singleton-compat-40.0.0.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/wildfly/clustering/singleton/compat/main/wildfly-clustering-singleton-compat-40.0.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

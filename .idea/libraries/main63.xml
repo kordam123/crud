@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main63">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/as/webservices/main/jbossws-cxf-resources-7.3.8.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/as/webservices/main/wildfly-webservices-server-integration-40.0.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

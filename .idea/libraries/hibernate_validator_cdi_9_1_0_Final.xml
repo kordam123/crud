@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="hibernate-validator-cdi-9.1.0.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/hibernate/validator/cdi/main/hibernate-validator-cdi-9.1.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

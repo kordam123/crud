@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="main6">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/smallrye/openapi/main/smallrye-open-api-jaxrs-4.2.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/smallrye/openapi/main/smallrye-open-api-model-4.2.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/smallrye/openapi/main/smallrye-open-api-core-4.2.4.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="caffeine-3.2.4">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/com/github/ben-manes/caffeine/main/caffeine-3.2.4.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

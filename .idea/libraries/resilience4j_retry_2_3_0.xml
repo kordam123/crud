@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="resilience4j-retry-2.3.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/github/resilience4j/retry/main/resilience4j-retry-2.3.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

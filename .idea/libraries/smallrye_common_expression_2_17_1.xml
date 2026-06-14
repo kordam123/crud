@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="smallrye-common-expression-2.17.1">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/smallrye/common/expression/main/smallrye-common-expression-2.17.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

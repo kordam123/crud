@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="bcjmail-jdk18on-1.84">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/bouncycastle/bcmail/main/bcjmail-jdk18on-1.84.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

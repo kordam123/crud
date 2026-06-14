@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence
+                                 https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd"
+             version="3.0">
+
+    <persistence-unit name="estudantesPU" transaction-type="JTA">
+        <!-- Aponta para o datasource criado no WildFly (ver instruções do CLI) -->
+        <jta-data-source>java:jboss/datasources/EstudantesDS</jta-data-source>
+
+        <properties>
+            <!-- update = cria/ajusta a tabela automaticamente ao subir a app -->
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <!-- mostra o SQL gerado no log do WildFly (útil para aprender/depurar) -->
+            <property name="hibernate.show_sql" value="true"/>
+            <property name="hibernate.format_sql" value="true"/>
+        </properties>
+    </persistence-unit>
+</persistence>

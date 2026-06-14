@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="main57">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/jakarta/enterprise/api/main/jakarta.enterprise.lang-model-4.1.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/jakarta/enterprise/api/main/jakarta.enterprise.cdi-el-api-4.1.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/jakarta/enterprise/api/main/jakarta.enterprise.cdi-api-4.1.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

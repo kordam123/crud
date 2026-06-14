@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="cxf-services-sts-core-4.0.11">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/apache/cxf/services-sts/main/cxf-services-sts-core-4.0.11.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

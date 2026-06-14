@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main12">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/hibernate/models/hibernate-models/main/hibernate-models-1.1.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/hibernate/models/hibernate-models/main/hibernate-models-jandex-1.1.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

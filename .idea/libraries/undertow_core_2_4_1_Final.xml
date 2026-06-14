@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="undertow-core-2.4.1.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/undertow/core/main/undertow-core-2.4.1.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

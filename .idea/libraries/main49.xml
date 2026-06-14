@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main49">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/api/main/opentelemetry-api-incubator-1.48.0-alpha.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/api/main/opentelemetry-api-1.48.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

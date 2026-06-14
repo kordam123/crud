@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main46">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/semconv/main/opentelemetry-semconv-1.32.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/semconv/main/opentelemetry-semconv-incubating-1.32.0-alpha.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

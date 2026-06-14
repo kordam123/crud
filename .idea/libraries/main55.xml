@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main55">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/instrumentation/annotations/main/opentelemetry-instrumentation-annotations-support-2.14.0-alpha.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/opentelemetry/instrumentation/annotations/main/opentelemetry-instrumentation-annotations-2.14.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="main3">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/hornetq/client/main/hornetq-jakarta-client-2.4.11.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/hornetq/client/main/hornetq-commons-2.4.11.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/hornetq/client/main/hornetq-core-client-2.4.11.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

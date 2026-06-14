@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="main9">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/apache/activemq/artemis/client/main/artemis-jakarta-client-2.53.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/apache/activemq/artemis/client/main/artemis-core-client-2.53.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/apache/activemq/artemis/client/main/artemis-hqclient-protocol-2.53.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/apache/activemq/artemis/client/main/artemis-selector-2.53.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

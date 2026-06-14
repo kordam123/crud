@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="netty-buffer-4.1.133.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/netty/netty-buffer/main/netty-buffer-4.1.133.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

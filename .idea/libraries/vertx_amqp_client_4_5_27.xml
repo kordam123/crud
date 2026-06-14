@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="vertx-amqp-client-4.5.27">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/vertx/client/amqp/main/vertx-amqp-client-4.5.27.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

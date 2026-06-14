@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="wildfly-clustering-session-container-spi-10.0.7.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/wildfly/clustering/session/container/spi/main/wildfly-clustering-session-container-spi-10.0.7.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

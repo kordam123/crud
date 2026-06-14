@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="jbossws-cxf-client-7.3.8.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/ws/jaxws-client/main/jbossws-cxf-client-7.3.8.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="guava-33.0.0-jre">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/com/google/guava/main/guava-33.0.0-jre.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main39">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/eclipse/jgit/main/org.eclipse.jgit.ssh.apache-7.6.0.202603022253-r.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/eclipse/jgit/main/org.eclipse.jgit-7.6.0.202603022253-r.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

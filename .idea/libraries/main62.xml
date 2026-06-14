@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main62">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/hibernate/search/engine/main/hibernate-search-engine-8.3.0.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/hibernate/search/engine/main/hibernate-search-util-common-8.3.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

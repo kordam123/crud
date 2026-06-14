@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="snakeyaml-2.6">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/yaml/snakeyaml/main/snakeyaml-2.6.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

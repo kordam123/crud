@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="main">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/micrometer/main/micrometer-commons-1.16.5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/micrometer/main/micrometer-core-1.16.5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/micrometer/main/micrometer-registry-prometheus-1.16.5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/io/micrometer/main/micrometer-registry-otlp-1.16.5.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

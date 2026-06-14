@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="main28">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/hibernate/search/backend/elasticsearch/main/hibernate-search-backend-elasticsearch-8.3.0.Final.jar!/" />
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/hibernate/search/backend/elasticsearch/main/hibernate-search-backend-elasticsearch-client-rest4-8.3.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

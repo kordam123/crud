@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="microprofile-lra-api-2.0.2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/eclipse/microprofile/lra/api/main/microprofile-lra-api-2.0.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

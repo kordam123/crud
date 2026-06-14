@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="wildfly-clustering-infinispan-client-api-40.0.0.Final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/wildfly/clustering/infinispan/client/api/main/wildfly-clustering-infinispan-client-api-40.0.0.Final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

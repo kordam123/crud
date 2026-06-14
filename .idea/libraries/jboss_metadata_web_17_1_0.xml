@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="jboss-metadata-web-17.1.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/modules/system/layers/base/org/jboss/metadata/web/main/jboss-metadata-web-17.1.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
