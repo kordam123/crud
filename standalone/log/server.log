@@ -1189,3 +1189,19 @@
 2026-06-14 16:54:11,190 INFO  [stdout] (default task-3)         estudante e1_0 
 2026-06-14 16:54:11,190 INFO  [stdout] (default task-3)     order by
 2026-06-14 16:54:11,192 INFO  [stdout] (default task-3)         e1_0.id
+2026-06-14 17:07:12,967 INFO  [org.jboss.as.repository] (ServerService Thread Pool -- 95) WFLYDR0001: Content added at location C:\Users\Thimbax\Desktop\lab\crud\standalone\data\content\e7\881e1252f1faecf2fd4147390e854a024fe583\content
+2026-06-14 17:07:12,975 INFO  [org.jboss.as.server.deployment] (MSC service thread 1-2) WFLYSRV0027: Starting deployment of "holla-api-1.0.war" (runtime-name: "holla-api-1.0.war")
+2026-06-14 17:07:13,298 INFO  [org.jboss.resteasy.resteasy_jaxrs.i18n] (ServerService Thread Pool -- 97) RESTEASY002225: Deploying jakarta.ws.rs.core.Application: class com.exemplo.AplicacaoREST
+2026-06-14 17:07:13,306 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 97) WFLYUT0021: Registered web context: '/holla-api-1.0' for server 'default-server'
+2026-06-14 17:07:13,343 INFO  [org.jboss.as.server] (ServerService Thread Pool -- 95) WFLYSRV0010: Deployed "holla-api-1.0.war" (runtime-name : "holla-api-1.0.war")
+2026-06-14 17:07:35,315 INFO  [stdout] (default task-3) Hibernate: 
+2026-06-14 17:07:35,315 INFO  [stdout] (default task-3)     select
+2026-06-14 17:07:35,316 INFO  [stdout] (default task-3)         e1_0.id,
+2026-06-14 17:07:35,316 INFO  [stdout] (default task-3)         e1_0.curso,
+2026-06-14 17:07:35,316 INFO  [stdout] (default task-3)         e1_0.email,
+2026-06-14 17:07:35,316 INFO  [stdout] (default task-3)         e1_0.idade,
+2026-06-14 17:07:35,316 INFO  [stdout] (default task-3)         e1_0.nome 
+2026-06-14 17:07:35,326 INFO  [stdout] (default task-3)     from
+2026-06-14 17:07:35,328 INFO  [stdout] (default task-3)         estudante e1_0 
+2026-06-14 17:07:35,328 INFO  [stdout] (default task-3)     order by
+2026-06-14 17:07:35,328 INFO  [stdout] (default task-3)         e1_0.id
